@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat-App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="auth-container">
+      <h1>Chat App</h1>
+      <p>Connect. Chat.Share.</p>
+      <div id="link">
+        <a href="#" id="signuplink">Sign Up</a>
+        <a href="#" id="signinlink">Sign In</a>
+      </div>
+      <div id="signupscreen">
+        <h2>Create Your Account</h2>
+        <p>Join our chat community today!</p>
+        <form id="signupform">
+          <label>Email Address</label>
+          <div class="input-style">
+            <i class="fa-solid fa-envelope iconStyle"></i>
+            <input
+              id="signupinp"
+              type="email"
+              placeholder="Enter your Email Address here"
+            />
+          </div>
+
+          <label>Password</label>
+          <div class="input-style">
+            <i class="fa-solid fa-user-lock iconStyle"></i>
+            <input
+              id="passwordinp"
+              type="password"
+              placeholder="Enter your password here"
+            />
+          </div>
+
+          <button id="signupbtn" type="submit">SIGN UP</button>
+        </form>
+        <p>
+          Already have an account?
+          <a href="#" id="signinlink-bottom">Sign In</a>
+        </p>
+      </div>
+
+      <div id="signinscreen">
+        <h2>Welcome back!</h2>
+        <p>Sign in to continue chatting.</p>
+        <form id="signinform">
+          <label>Email Address</label>
+          <div class="input-style">
+            <i class="fa-solid fa-envelope iconStyle"></i>
+            <input
+              id="signininp"
+              type="email"
+              placeholder="Enter your Email Address here"
+            />
+          </div>
+          <label>Password</label>
+          <div class="input-style">
+            <i class="fa-solid fa-user-lock iconStyle"></i>
+            <input
+              id="passwordlogin"
+              type="password"
+              placeholder="Enter your password here"
+            />
+          </div>
+          <button id="signinbtn" type="submit">SIGN IN</button>
+        </form>
+        <p>Don't have an account?</p>
+        <a href="#" id="signuplink-bottom"> Sign Up</a>
+      </div>
+    </div>
+
+    <div id="loginscreen">
+      <h2 class="welcome-heading">Welcome!</h2>
+      <p class="welcome-subtitle">Create your username</p>
+      <div class="input-style">
+        <i class="fa-solid fa-circle-user iconStyle"></i>
+        <input id="input" type="text" placeholder="Enter Your Name Here" />
+      </div>
+      <button id="enterbtn" type="submit">Enter</button>
+    </div>
+    <div id="user-container">
+      <div id="room">
+        <h1>Choose a Chat Room</h1>
+        <!-- <p id="sucees" hidden></p> -->
+        <div id="sucees" hidden>
+          <div class="success-stars">✦ ✨ ✦</div>
+
+          <div class="success-tick">✓</div>
+
+          <h2>Congratulations!</h2>
+
+          <p id="successText"></p>
+
+          <div class="success-stars">✨ ✦ ✨</div>
+        </div>
+
+        <div id="fixed-rooms" class="room-grid"></div>
+        <div id="dynamic-div">
+          <h2>Public Rooms</h2>
+          <div id="public-rooms" class="room-grid"></div>
+          <h2>Private Rooms</h2>
+          <div id="private-rooms" class="room-grid"></div>
+        </div>
+        <div>
+          <h3>Create a Room</h3>
+          <p>Create your own private chat room</p>
+          <button id="create-room-btn">Create Room</button>
+        </div>
+      </div>
+      <div>
+        <form id="create-room-form">
+          <label>Name</label>
+          <input id="create-room-nameinp" placeholder="Enter room name" />
+
+          <h3>Room Privacy</h3>
+          <label>Private</label>
+          <input
+            type="radio"
+            id="privateroom"
+            name="room-privacy"
+            value="private"
+            checked
+          />
+          <label>Public</label>
+          <input
+            type="radio"
+            id="publicRoom"
+            name="room-privacy"
+            value="public"
+          />
+
+          <div id="passwordshow">
+            <label>Password</label>
+            <input
+              id="create-room-passwordinp"
+              placeholder="Enter your password here"
+              type="password"
+            />
+          </div>
+
+          <button type="submit" id="create-room-formbtn">Create button</button>
+          <button type="button" id="cancel-create-room">Cancel</button>
+        </form>
+      </div>
+      <div id="chatscreen">
+        <h1>Chat Room</h1>
+        <button id="backbtn">Leave Room</button>
+        <ul id="list"></ul>
+        <input id="inp" type="text" placeholder="Type a message..." />
+        <button id="btn">Send</button>
+      </div>
+      <button id="signoutbtn">Log Out</button>
+      <div id="logout-confirm" hidden>
+        <h2>Are you sure?</h2>
+        <p>Are you sure you want to log out?</p>
+
+        <button id="cancel-logout">Cancel</button>
+        <button id="confirm-logout">Log Out</button>
+      </div>
+    </div>
+    <div id="logout-success" hidden>
+      <div class="success-icon">✓</div>
+      <h2>Logged Out Successfully!</h2>
+      <p>You have been logged out of your account.</p>
+    </div>
+
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

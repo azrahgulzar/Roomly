@@ -1,0 +1,944 @@
+/* ==================================================
+   CHAT APP — PREMIUM SIGNATURE DESIGN
+   Electric Blue | Violet | Ice White
+================================================== */
+
+/* ---------- 1. GLOBAL DESIGN ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #26365b;
+  background:
+    radial-gradient(ellipse at 8% 5%, #8fe0ff 0%, transparent 35%),
+    radial-gradient(ellipse at 95% 12%, #c5aaff 0%, transparent 36%),
+    radial-gradient(ellipse at 50% 100%, #a9eaff 0%, transparent 42%),
+    linear-gradient(135deg, #dff6ff 0%, #e9e5ff 48%, #e3f5ff 100%);
+  background-attachment: fixed;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+input {
+  outline: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- 2. MAIN AUTH / WELCOME SCREEN ---------- */
+
+#auth-container {
+  width: 100%;
+  max-width: 490px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+/* Main Chat App heading */
+
+#auth-container > h1 {
+  margin: 0 0 7px;
+  color: #3155c7;
+  font-size: clamp(43px, 8vw, 58px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  text-shadow: 0 5px 18px rgba(66, 105, 210, 0.13);
+}
+
+/* Connect Chat Share subtitle */
+
+#auth-container > p {
+  margin: 0 0 28px;
+  color: #6379ae;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Sign Up / Sign In navigation */
+
+#link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 0 auto 28px;
+}
+
+#link a {
+  min-width: 125px;
+  padding: 13px 24px;
+  border: 1px solid #c7d9ff;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #ffffff, #eaf2ff);
+  color: #4665c3;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 7px 18px rgba(75, 105, 190, 0.12);
+}
+
+#link a:hover {
+  color: white;
+  background: linear-gradient(120deg, #3978f5, #9169ef);
+  border-color: transparent;
+}
+
+/* ---------- 3. SIGNUP & SIGNIN CARDS ---------- */
+
+#signupscreen,
+#signinscreen {
+  width: 100%;
+  padding: 32px 29px;
+  margin: 0 auto 25px;
+  text-align: left;
+  background: linear-gradient(145deg, #ffffff, #f0f6ff);
+  border: 1px solid #c9dfff;
+  border-radius: 23px;
+  box-shadow: 0 17px 42px rgba(66, 99, 177, 0.15);
+}
+
+#signupscreen h2,
+#signinscreen h2 {
+  margin: 0 0 9px;
+  color: #3556b5;
+  font-size: 25px;
+  font-weight: 800;
+  text-align: center;
+}
+
+#signupscreen > p,
+#signinscreen > p {
+  color: #7484a2;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+#signupform,
+#signinform {
+  margin-top: 24px;
+}
+
+#signupform label,
+#signinform label {
+  display: block;
+  margin: 14px 0 7px;
+  color: #485d83;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ---------- 4. INPUT FIELDS ---------- */
+
+.input-style {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 51px;
+  margin: 10px 0 18px;
+  padding: 0 15px;
+  background: #f0f6ff;
+  border: 1px solid #d4e3fa;
+  border-radius: 13px;
+  transition: 0.25s ease;
+}
+
+.input-style:focus-within {
+  background: #ffffff;
+  border-color: #7194f3;
+  box-shadow: 0 0 0 4px rgba(90, 128, 235, 0.13);
+}
+
+.iconStyle {
+  flex-shrink: 0;
+  color: #627fe0;
+  font-size: 17px;
+}
+
+.input-style input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: none;
+  background: transparent;
+  color: #30436b;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #9aa9c3;
+}
+
+/* Signup / Signin buttons */
+
+#signupbtn,
+#signinbtn {
+  width: 100%;
+  min-height: 48px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #397af4, #8b68ee);
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  box-shadow: 0 8px 19px rgba(77, 108, 222, 0.24);
+}
+
+#signupbtn:hover,
+#signinbtn:hover {
+  box-shadow: 0 11px 24px rgba(77, 108, 222, 0.34);
+}
+
+/* Bottom links */
+
+#signupscreen a,
+#signinscreen a {
+  color: #526fda;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+/* ---------- 5. USERNAME SCREEN ---------- */
+
+#loginscreen {
+  width: 92%;
+  max-width: 430px;
+  margin: 55px auto;
+  padding: 36px 30px;
+  text-align: center;
+  background: linear-gradient(145deg, #ffffff, #eff6ff);
+  border: 1px solid #c9dfff;
+  border-radius: 25px;
+  box-shadow: 0 20px 48px rgba(66, 99, 177, 0.17);
+}
+
+.welcome-heading {
+  margin: 0 0 8px;
+  color: #3658ba;
+  font-size: 34px;
+  font-weight: 850;
+}
+
+.welcome-subtitle {
+  margin-bottom: 25px;
+  color: #7585a3;
+  font-size: 15px;
+}
+
+#enterbtn {
+  width: 100%;
+  min-height: 47px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #397af4, #8b68ee);
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 8px 19px rgba(77, 108, 222, 0.23);
+}
+
+/* ---------- 6. ROOM DASHBOARD ---------- */
+
+#room {
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #ffffff, #f2f8ff);
+  border: 1px solid #c8e1ff;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(66, 99, 177, 0.15);
+}
+
+#room > h1 {
+  margin: 0 0 25px;
+  color: #3456b6;
+  font-size: 29px;
+  font-weight: 850;
+  text-align: center;
+}
+
+#room h2 {
+  color: #4763bd;
+  font-size: 20px;
+}
+
+#room h3 {
+  color: #405aa8;
+}
+
+#sucees {
+  padding: 20px;
+  margin-bottom: 22px;
+  text-align: center;
+  background: linear-gradient(135deg, #e1fff4, #e8f7ff);
+  border: 1px solid #bdebdc;
+  border-radius: 18px;
+}
+
+.success-stars {
+  color: #6b83e8;
+  font-size: 22px;
+}
+
+.success-tick {
+  color: #1ca77a;
+  font-size: 35px;
+  font-weight: 900;
+}
+
+/* ---------- 7. ROOM CARDS ---------- */
+
+.room-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding: 5px;
+}
+
+.roomcard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 125px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 5px 12px;
+  padding: 17px;
+  background: linear-gradient(115deg, #e8f5ff, #f0edff);
+  border: 1px solid #d2e2fa;
+  border-radius: 16px;
+  transition: 0.25s ease;
+}
+
+.roomcard:hover {
+  transform: translateY(-3px);
+  border-color: #9bbaf5;
+  box-shadow: 0 9px 22px rgba(75, 112, 190, 0.14);
+}
+
+.roomcard h3 {
+  margin: 4px 0;
+  color: #3d59b0;
+  font-size: 16px;
+}
+
+.roomcard p {
+  margin: 4px 0;
+  color: #7889a7;
+  font-size: 13px;
+}
+
+.roomcard button {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+/* Dynamic room headings */
+
+#dynamic-div > h2 {
+  margin: 24px 0 10px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #dce8fa;
+}
+
+/* ---------- 8. CREATE ROOM INVITATION ---------- */
+
+#room > div:last-child {
+  margin-top: 27px;
+  padding: 24px;
+  text-align: center;
+  background: linear-gradient(125deg, #dff5ff, #e9e1ff);
+  border: 1px solid #c9ddff;
+  border-radius: 19px;
+}
+
+#room > div:last-child h3 {
+  margin-top: 0;
+  color: #3c57b0;
+  font-size: 21px;
+}
+
+#room > div:last-child p {
+  color: #7283a4;
+  font-size: 14px;
+}
+
+/* ---------- 9. CREATE ROOM FORM ---------- */
+
+#create-room-form {
+  width: 92%;
+  max-width: 540px;
+  margin: 30px auto;
+  padding: 36px 32px;
+  background: linear-gradient(145deg, #ffffff, #f0f7ff);
+  border: 1px solid #c9dfff;
+  border-radius: 24px;
+  box-shadow: 0 19px 48px rgba(66, 99, 177, 0.17);
+}
+
+#create-room-form > label,
+#create-room-form h3,
+#passwordshow label {
+  color: #465d87;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#create-room-form h3 {
+  margin: 22px 0 13px;
+  font-size: 19px;
+}
+
+#create-room-form > input:not([type="radio"]),
+#passwordshow input {
+  display: block;
+  width: 100%;
+  min-height: 49px;
+  margin: 10px 0 18px;
+  padding: 12px 15px;
+  background: #f2f7ff;
+  border: 1px solid #d1e2f8;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+#create-room-form > input:focus,
+#passwordshow input:focus {
+  background: #ffffff;
+  border-color: #7897ed;
+  box-shadow: 0 0 0 4px rgba(100, 132, 226, 0.12);
+}
+
+#create-room-form input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  margin: 10px 8px 10px 5px;
+  accent-color: #627ee0;
+  vertical-align: middle;
+}
+
+#passwordshow {
+  margin-top: 20px;
+}
+
+#create-room-form button {
+  min-height: 45px;
+  margin: 12px 7px 0 0;
+}
+
+/* Cancel button */
+
+#cancel-create-room {
+  background: linear-gradient(120deg, #8496b5, #647b9e) !important;
+}
+
+/* ---------- 10. CHAT SCREEN ---------- */
+
+#chatscreen {
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 26px;
+  background: linear-gradient(145deg, #ffffff, #f1f7ff);
+  border: 1px solid #c9e0ff;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(66, 99, 177, 0.16);
+}
+
+#chatscreen > h1 {
+  margin-top: 0;
+  color: #3557b4;
+  font-size: 27px;
+}
+
+#backbtn {
+  background: linear-gradient(120deg, #7187d8, #8b75dc) !important;
+}
+
+/* Chat messages area */
+
+#list {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  max-height: 440px;
+  overflow-y: auto;
+  padding: 17px;
+  margin: 20px 0;
+  list-style: none;
+  background: linear-gradient(145deg, #eaf5ff, #f1efff);
+  border: 1px solid #d5e4f8;
+  border-radius: 17px;
+}
+
+/* Sent and received messages */
+
+.sent,
+.recived {
+  width: fit-content;
+  max-width: 78%;
+  margin: 8px 0;
+  padding: 11px 15px;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  border-radius: 15px;
+}
+
+.sent {
+  align-self: flex-end;
+  margin-left: auto;
+  color: white;
+  background: linear-gradient(120deg, #4c7ff1, #8b70ed);
+  border-bottom-right-radius: 4px;
+}
+
+.recived {
+  align-self: flex-start;
+  margin-right: auto;
+  color: #405273;
+  background: #ffffff;
+  border: 1px solid #dce6f5;
+  border-bottom-left-radius: 4px;
+}
+
+/* Chat input */
+
+#inp {
+  width: calc(100% - 95px);
+  min-height: 47px;
+  padding: 12px 14px;
+  background: #f2f7ff;
+  border: 1px solid #d1e1f6;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+#inp:focus {
+  background: white;
+  border-color: #7897ed;
+  box-shadow: 0 0 0 4px rgba(100, 132, 226, 0.12);
+}
+
+#btn {
+  min-height: 47px;
+  min-width: 82px;
+  margin-left: 7px;
+}
+
+/* ---------- 11. LOGOUT BUTTON & MODALS ---------- */
+
+#signoutbtn {
+  display: block;
+  margin: 15px auto 25px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #ef7090, #e68bb0);
+  color: white;
+  font-size: 14px;
+  font-weight: 750;
+  box-shadow: 0 7px 17px rgba(220, 105, 145, 0.2);
+}
+
+#logout-confirm,
+#logout-success {
+  width: 92%;
+  max-width: 390px;
+  margin: 25px auto;
+  padding: 28px;
+  text-align: center;
+  background: linear-gradient(145deg, #ffffff, #f1f7ff);
+  border: 1px solid #d2e3f8;
+  border-radius: 22px;
+  box-shadow: 0 18px 45px rgba(66, 99, 177, 0.18);
+}
+
+#logout-confirm h2,
+#logout-success h2 {
+  color: #3c59b2;
+}
+
+.success-icon {
+  color: #20aa7b;
+  font-size: 42px;
+  font-weight: 900;
+}
+
+/* ---------- 12. SCROLLBAR ---------- */
+
+.room-grid::-webkit-scrollbar,
+#list::-webkit-scrollbar {
+  width: 7px;
+}
+
+.room-grid::-webkit-scrollbar-thumb,
+#list::-webkit-scrollbar-thumb {
+  background: linear-gradient(#83b9f5, #a99af0);
+  border-radius: 20px;
+}
+
+/* ---------- 13. MOBILE RESPONSIVE ---------- */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 15px 10px;
+  }
+
+  #auth-container {
+    margin: 25px auto;
+  }
+
+  #auth-container > h1 {
+    font-size: 43px;
+  }
+
+  #auth-container > p {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+  }
+
+  #link {
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  #link a {
+    min-width: 115px;
+    padding: 12px 17px;
+  }
+
+  #signupscreen,
+  #signinscreen {
+    padding: 26px 19px;
+  }
+
+  #loginscreen {
+    padding: 30px 21px;
+    margin: 35px auto;
+  }
+
+  #room,
+  #chatscreen {
+    padding: 19px;
+    border-radius: 20px;
+  }
+
+  #room > h1 {
+    font-size: 24px;
+  }
+
+  .roomcard {
+    grid-template-columns: minmax(0, 1fr) 100px;
+    padding: 13px;
+  }
+
+  .roomcard h3 {
+    font-size: 14px;
+  }
+
+  .roomcard p {
+    font-size: 12px;
+  }
+
+  #create-room-form {
+    padding: 27px 19px;
+  }
+
+  #list {
+    min-height: 250px;
+    max-height: 390px;
+    padding: 12px;
+  }
+
+  .sent,
+  .recived {
+    max-width: 88%;
+  }
+
+  #inp {
+    width: calc(100% - 82px);
+  }
+
+  #btn {
+    min-width: 70px;
+    padding: 11px 12px;
+  }
+}
+/* =========================================
+   FINAL BUTTON & ROOM CARD IMPROVEMENTS
+========================================= */
+
+/* ROOM CARDS */
+
+.roomcard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 125px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 9px 14px;
+  padding: 18px;
+  background: linear-gradient(120deg, #e9f6ff, #f0edff);
+  border: 1px solid #c9e0ff;
+  border-radius: 17px;
+}
+
+.roomcard h3 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.roomcard p {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+/* Dynamic room: Join button */
+
+.roomcard:has(button:nth-of-type(2)) button:first-of-type {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Dynamic room: Delete button */
+
+.roomcard:has(button:nth-of-type(2)) button:nth-of-type(2) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/* Fixed rooms: only Join button */
+
+.roomcard:not(:has(button:nth-of-type(2))) button {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+/* JOIN ROOM BUTTON */
+
+.roomcard button:first-of-type {
+  background: linear-gradient(120deg, #347cf5, #795de9);
+  color: white;
+  border: none;
+  border-radius: 11px;
+  padding: 11px 13px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 5px 13px rgba(70, 105, 220, 0.23);
+}
+
+.roomcard button:first-of-type:hover {
+  background: linear-gradient(120deg, #2468e8, #6748d8);
+}
+
+/* DELETE ROOM BUTTON */
+
+.roomcard button:nth-of-type(2) {
+  background: linear-gradient(120deg, #ff8295, #e85e83);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 12px;
+  font-weight: 750;
+  box-shadow: 0 4px 11px rgba(220, 90, 125, 0.18);
+}
+
+.roomcard button:nth-of-type(2):hover {
+  background: linear-gradient(120deg, #ef6680, #d94b72);
+}
+
+/* CREATE ROOM INVITATION */
+
+#room > div:last-child {
+  margin-top: 28px;
+  padding: 27px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #d9f4ff, #e5dcff);
+  border: 1px solid #bedcff;
+  border-radius: 21px;
+  box-shadow: 0 9px 23px rgba(85, 115, 190, 0.10);
+}
+
+#room > div:last-child h3 {
+  color: #354fae;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+#room > div:last-child p {
+  color: #62769c;
+  font-size: 14px;
+}
+
+/* CREATE ROOM BUTTON */
+
+#create-room-btn {
+  min-width: 155px;
+  padding: 14px 24px !important;
+  border: none !important;
+  border-radius: 13px !important;
+  background: linear-gradient(120deg, #397bf4, #9165ed) !important;
+  color: white !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 8px 19px rgba(80, 105, 220, 0.27);
+}
+
+#create-room-btn:hover {
+  background: linear-gradient(120deg, #2869e8, #8054dc) !important;
+  box-shadow: 0 11px 23px rgba(80, 105, 220, 0.35);
+}
+
+/* CREATE ROOM FORM BUTTON */
+
+#create-room-formbtn {
+  background: linear-gradient(120deg, #397bf4, #8567ed) !important;
+  color: white !important;
+  min-width: 145px;
+  font-weight: 800 !important;
+}
+
+/* CANCEL CREATE ROOM BUTTON */
+
+#cancel-create-room {
+  background: linear-gradient(120deg, #8296b8, #617797) !important;
+  color: white !important;
+  min-width: 100px;
+  font-weight: 750 !important;
+}
+
+/* LOGOUT BUTTON */
+
+#signoutbtn {
+  background: linear-gradient(120deg, #f17b98, #df6590) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 12px;
+  padding: 13px 27px;
+  font-weight: 800;
+  box-shadow: 0 7px 17px rgba(220, 95, 135, 0.22);
+}
+
+#signoutbtn:hover {
+  background: linear-gradient(120deg, #e96888, #cf4f7c) !important;
+}
+
+/* LOGOUT POPUP BUTTONS */
+
+#logout-confirm button {
+  min-width: 105px;
+  margin: 9px 5px;
+  border-radius: 11px;
+  font-weight: 750;
+}
+
+#cancel-logout {
+  background: linear-gradient(120deg, #8296b8, #647b9e) !important;
+}
+
+#confirm-logout {
+  background: linear-gradient(120deg, #f17b98, #df6590) !important;
+}
+
+/* MOBILE ADJUSTMENT */
+
+@media (max-width: 600px) {
+  .roomcard {
+    grid-template-columns: minmax(0, 1fr) 105px;
+    gap: 9px 10px;
+    padding: 13px;
+  }
+
+  .roomcard button {
+    font-size: 12px !important;
+    padding: 10px 8px !important;
+  }
+
+  #create-room-btn {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  #create-room-formbtn,
+  #cancel-create-room {
+    margin: 7px 3px;
+  }
+}
+/* Logout popup - centered on screen */
+#logout-confirm {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+
+  width: min(340px, calc(100% - 40px)) !important;
+  margin: 0 !important;
+  padding: 28px 24px !important;
+
+  background: #ffffff !important;
+  border-radius: 22px !important;
+  box-shadow: 0 20px 60px rgba(30, 40, 90, 0.25) !important;
+
+  z-index: 9999 !important;
+  text-align: center !important;
+}
+
+/* Background overlay */
+body:has(#logout-confirm:not([hidden]))::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 60, 0.45);
+  backdrop-filter: blur(4px);
+  z-index: 9998;
+}
+
+/* Logout success popup */
+#logout-success {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+
+  width: min(340px, calc(100% - 40px)) !important;
+  margin: 0 !important;
+  padding: 30px 24px !important;
+
+  background: #ffffff !important;
+  border-radius: 22px !important;
+  box-shadow: 0 20px 60px rgba(30, 40, 90, 0.25) !important;
+
+  z-index: 10000 !important;
+  text-align: center !important;
+}
